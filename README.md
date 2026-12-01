@@ -1,25 +1,14 @@
-# Eventos ARCKHê em 30 segundos
+[![arckhe-eventos-shorts — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventos-shorts/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Eventos ARCKHÉ AI em 30 segundos
 
+Nove shorts verticais (9:16, 1080×1920, ~30 s) com o avatar e a voz do Nei Maldaner, um por área de assunto do
+[eventos.https://linnoff88-dev.github.io/arckhe-eventos-shorts](https://linnoff88-dev.github.io/arckhe-eventos-shorts/): RSI, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, JEV,
+Gestão de IA, AGI-ready e WebMCP. Cada vídeo tem um gancho, uma tese com fatos da própria página da área e o convite:
+os projetos e cursos são gratuitos em [https://linnoff88-dev.github.io/arckhe-eventos-shorts](https://linnoff88-dev.github.io/arckhe-eventos-shorts).
 
-Nove shorts verticais (9:16, 1080êâ1920, ~30 s) com o avatar e a voz do Nei Maldaner, um por êÂ¡rea de assunto do
-[eventos.ARCKHê.pro](https://eventos.ARCKHê.pro/): RSI, IA Cultivada, Claude ê¢â â Codex, Codex + Claude, OSWork, JEV,
-GestêÂ£o de IA, AGI-ready e WebMCP. Cada vêÂ­deo tem um gancho, uma tese com fatos da prêÂ³pria pêÂ¡gina da êÂ¡rea e o convite:
-os projetos e cursos sêÂ£o gratuitos em [ARCKHê AI](https://ARCKHê AI).
+- Página com os nove players e o link de cada área: https://linnoff88-dev.github.io/arckhe-eventos-shorts/
+- Os MP4 ficam na release [v1.0.0](https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0) (`<area>.mp4`); o repo só tem a página.
+- Produzidos com o [Explicavideos](https://linnoff88-dev.github.io/arckhe-eventos-shorts/guia/) (v2, modo 9:16): HeyGen Studio pela assinatura, Whisper local, HyperFrames.
 
-- PêÂ¡gina com os nove players e o link de cada êÂ¡rea: https://linnoff88-dev.github.io/
-- Os MP4 ficam na release [v1.0.0](https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0) (`<area>.mp4`); o repo sêÂ³ tem a pêÂ¡gina.
-- Produzidos com o [Explicavideos](https://linnoff88-dev.github.io/ (v2, modo 9:16): HeyGen Studio pela assinatura, Whisper local, HyperFrames.
-
-Para trocar a origem dos vêÂ­deos, edite a constante `RELEASE_BASE` no topo do `index.html`.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Para trocar a origem dos vídeos, edite a constante `RELEASE_BASE` no topo do `index.html`.
