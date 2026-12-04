@@ -9,6 +9,6 @@ os projetos e cursos são gratuitos em [https://linnoff88-dev.github.io/arckhe-e
 
 - Página com os nove players e o link de cada área: https://linnoff88-dev.github.io/arckhe-eventos-shorts/
 - Os MP4 ficam na release [v1.0.0](https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0) (`<area>.mp4`); o repo só tem a página.
-- Produzidos com o [Explicavideos](https://linnoff88-dev.github.io/arckhe-eventos-shorts/guia/) (v2, modo 9:16): HeyGen Studio pela assinatura, Whisper local, HyperFrames.
+- Produzidos com o [Explicavideos](https://linnoff88-dev.github.io/arckhe-eventos-shorts/) (v2, modo 9:16): HeyGen Studio pela assinatura, Whisper local, HyperFrames.
 
 Para trocar a origem dos vídeos, edite a constante `RELEASE_BASE` no topo do `index.html`.

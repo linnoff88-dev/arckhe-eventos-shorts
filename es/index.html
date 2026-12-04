@@ -1,15 +1,36 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eventos ARCKHÉ en 30 segundos</title>
-<meta name="description" content="Nueve shorts de 30 segundos con Nei Maldaner, uno por área de eventos.ARCKHÉ AI. Proyectos y cursos gratuitos en ARCKHÉ AI.">
-<meta property="og:title" content="Eventos ARCKHÉ en 30 segundos">
-<meta property="og:description" content="Nueve shorts de 30 segundos con Nei Maldaner, uno por área de eventos.ARCKHÉ AI. Proyectos y cursos gratuitos en ARCKHÉ AI.">
-<meta property="og:url" content="https://linnoff88-dev.github.io/arckhe-eventos-shorts/
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23171b20'/%3E%3Cpath d='M11 8l12 8-12 8z' fill='%23efbe69'/%3E%3C/svg%3E">
-<style>
+<!doctype html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eventos ARCKHÉ en 30 segundos</title><meta name="description" content="Nueve shorts de 30 segundos con Nei Maldaner, uno por área de eventos.ARCKHÉ AI. Proyectos y cursos gratuitos en ARCKHÉ AI."><meta property="og:title" content="Eventos ARCKHÉ en 30 segundos"><meta property="og:description" content="Nueve shorts de 30 segundos con Nei Maldaner, uno por área de eventos.ARCKHÉ AI. Proyectos y cursos gratuitos en ARCKHÉ AI."><meta property="og:url" content="https://linnoff88-dev.github.io/arckhe-eventos-shorts/
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23171b20'/%3E%3Cpath d='M11 8l12 8-12 8z' fill='%23efbe69'/%3E%3C/svg%3E"><style>
 :root{color-scheme:dark;--bg:#0e1115;--panel:#171b20;--line:#2a3139;--ink:#f7f1e7;--dim:#a9b1bc;--amber:#efbe69;--amber2:#ffb638}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -35,49 +56,66 @@ h2{font-size:21px;line-height:1.2;margin:0}
 .btn:focus-visible,.cta:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 footer{border-top:1px solid var(--line);padding:28px 16px 48px;text-align:center;color:var(--dim);font-size:15px}
 footer p{max-width:720px;margin:6px auto}
-</style>
-</head>
-<body>
-<header style="position:relative"><nav class="langs" style="position:absolute;top:16px;right:16px;font:600 14px/1 system-ui"><a href="../" hreflang="pt">PT</a> · <a href="../en/" hreflang="en">EN</a> · <b>ES</b></nav>
-  <div class="kick">Eventos ARCKHÉ · 9 áreas · 30 segundos cada una</div>
-  <h1>Las nueve áreas de Eventos ARCKHÉ, en 30 segundos cada una, con Nei.</h1>
-  <p class="lead">Un video vertical por área: el gancho, la idea central con datos de la propia página y la invitación. Toca para ver; el botón lleva al área completa.</p>
-  <a class="cta" href="https://linnoff88-dev.github.io/arckhe-ai/">Proyectos y cursos gratuitos en ARCKHÉ AI →</a>
-</header>
-<main>
-  <div class="grid" id="grid"></div>
-</main>
-<footer>
-  <p>Avatar y voz de Nei Maldaner · producidos con <a href="https://linnoff88-dev.github.io/arckhe-eventos-shorts/" (v2, 9:16).</p>
-  <p><a href="https://linnoff88-dev.github.io/arckhe-ai/">eventos.ARCKHÉ AI</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0">descargar los MP4 (release v1.0.0)</a></p>
-</footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F6F1E7;--bg2:#EFE8D8;--panel:#FFFFFF;--ink:#2A2620;--ink-soft:#463F33;--muted:#736A58;--faint:#9A9182;--line:#E4DAC7;--line2:#D7CBB2;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-theme=sepia]{--bg:#ECE0C9;--bg2:#E4D6BB;--panel:#F5ECD7;--ink:#43331F;--ink-soft:#5A4A34;--muted:#7C6A50;--faint:#9C8A6C;--line:#D8C8A9;--line2:#C9B792;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito] .wrap{max-width:920px}html[data-line-width="70"],html[data-line-width=largo] .wrap{max-width:1240px}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><header style="position:relative"><nav class="langs" style="position:absolute;top:16px;right:16px;font:600 14px/1 system-ui"><a href="../" hreflang="pt">PT</a> · <a href="../en/" hreflang="en">EN</a> · <b>ES</b></nav><div class="kick">Eventos ARCKHÉ · 9 áreas · 30 segundos cada una</div><h1>Las nueve áreas de Eventos ARCKHÉ, en 30 segundos cada una, con Nei.</h1><p class="lead">Un video vertical por área: el gancho, la idea central con datos de la propia página y la invitación. Toca para ver; el botón lleva al área completa.</p><a class="cta" href="https://linnoff88-dev.github.io/arckhe-ai/">Proyectos y cursos gratuitos en ARCKHÉ AI →</a></header><main><div class="grid" id="grid"></div></main><footer><p>Avatar y voz de Nei Maldaner · producidos con <a href="https://linnoff88-dev.github.io/arckhe-eventos-shorts/" (v2, 9:16).</p><p><a href="https://linnoff88-dev.github.io/arckhe-ai/">eventos.Arckhé</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a> · <a href="https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0">descargar los MP4 (release v1.0.0)</a></p></footer><script>
 // Origem dos vídeos: troque aqui para apontar a outro release/CDN. Cada vídeo é RELEASE_BASE + slug + '.mp4'.
 const RELEASE_BASE = 'https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/download/v1.0.0/';
 const AREAS = [
-  ["rsi", "RSI", "Tu empresa usa IA todos los días y no mejora. Porque esa IA termina ahí: responde y olvida."],
-  ["ia-cultivada", "IA Cultivada", "Tu modelo de IA es el mismo que el de tu competidor. Lo que cambia es el jardín."],
-  ["claude-codex", "Claude → Codex", "Estás atado a tu modelo de IA y ni te diste cuenta. No migres tu cerebro."],
-  ["codex-claude", "Codex + Claude", "¿Claude o Codex? Pregunta equivocada. Uno planea, el otro critica."],
-  ["oswork", "OSWork", "¿Cada conversación con la IA empieza de cero? Eso no es un sistema de trabajo, es chat."],
-  ["jev", "JEV", "¿Tu IA decide y no sabes por qué? Sin criterio ni evaluación, es una apuesta."],
-  ["gestao-ia", "Gestión de IA", "Crear agentes se volvió fácil. Gestionarlos, no. 2027 es el año de gestionar agentes."],
-  ["agi-ready", "AGI-ready", "La IA dejó de esperar órdenes. Tu trabajo ahora es dirigir agentes."],
-  ["webmcp", "WebMCP", "El próximo visitante de tu sitio quizá no sea una persona. Haz el diagnóstico gratuito."],
+["rsi", "RSI", "Tu empresa usa IA todos los días y no mejora. Porque esa IA termina ahí: responde y olvida."],
+["ia-cultivada", "IA Cultivada", "Tu modelo de IA es el mismo que el de tu competidor. Lo que cambia es el jardín."],
+["claude-codex", "Claude → Codex", "Estás atado a tu modelo de IA y ni te diste cuenta. No migres tu cerebro."],
+["codex-claude", "Codex + Claude", "¿Claude o Codex? Pregunta equivocada. Uno planea, el otro critica."],
+["oswork", "OSWork", "¿Cada conversación con la IA empieza de cero? Eso no es un sistema de trabajo, es chat."],
+["jev", "JEV", "¿Tu IA decide y no sabes por qué? Sin criterio ni evaluación, es una apuesta."],
+["gestao-ia", "Gestión de IA", "Crear agentes se volvió fácil. Gestionarlos, no. 2027 es el año de gestionar agentes."],
+["agi-ready", "AGI-ready", "La IA dejó de esperar órdenes. Tu trabajo ahora es dirigir agentes."],
+["webmcp", "WebMCP", "El próximo visitante de tu sitio quizá no sea una persona. Haz el diagnóstico gratuito."],
 ];
 const grid = document.getElementById('grid');
 AREAS.forEach(([slug, nome, gancho], i) => {
-  const card = document.createElement('article'); card.className = 'card';
-  card.innerHTML = `
-    <video controls preload="metadata" playsinline src="${RELEASE_BASE}${slug}-es.mp4" aria-label="${nome} en 30 segundos"></video>
-    <div class="body">
-      <div class="num">${String(i + 1).padStart(2, '0')} / ${String(AREAS.length).padStart(2, '0')}</div>
-      <h2>${nome}</h2>
-      <p class="hook">${gancho}</p>
-      <a class="btn" href="https://linnoff88-dev.github.io/arckhe-ai/">Ver el área →</a>
-    </div>`;
-  grid.appendChild(card);
+const card = document.createElement('article'); card.className = 'card';
+card.innerHTML = `
+<video controls preload="metadata" playsinline src="${RELEASE_BASE}${slug}-es.mp4" aria-label="${nome} en 30 segundos"></video><div class="body"><div class="num">${String(i + 1).padStart(2, '0')} / ${String(AREAS.length).padStart(2, '0')}</div><h2>${nome}</h2><p class="hook">${gancho}</p><a class="btn" href="https://linnoff88-dev.github.io/arckhe-ai/">Ver el área →</a></div>`;
+grid.appendChild(card);
 });
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
