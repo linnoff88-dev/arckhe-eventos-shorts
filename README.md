@@ -3,9 +3,9 @@
 # Eventos ARCKHÉ AI em 30 segundos
 
 Nove shorts verticais (9:16, 1080×1920, ~30 s) com o avatar e a voz do Nei Maldaner, um por área de assunto do
-[eventos.https://linnoff88-dev.github.io/arckhe-eventos-shorts](https://linnoff88-dev.github.io/arckhe-eventos-shorts/): RSI, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, JEV,
+[eventos.https://linnoff88-dev.github.io/arckhe-eventos-shorts/](https://linnoff88-dev.github.io/arckhe-eventos-shorts/): RSI, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, JEV,
 Gestão de IA, AGI-ready e WebMCP. Cada vídeo tem um gancho, uma tese com fatos da própria página da área e o convite:
-os projetos e cursos são gratuitos em [https://linnoff88-dev.github.io/arckhe-eventos-shorts](https://linnoff88-dev.github.io/arckhe-eventos-shorts).
+os projetos e cursos são gratuitos em [https://linnoff88-dev.github.io/arckhe-eventos-shorts/](https://linnoff88-dev.github.io/arckhe-eventos-shorts/).
 
 - Página com os nove players e o link de cada área: https://linnoff88-dev.github.io/arckhe-eventos-shorts/
 - Os MP4 ficam na release [v1.0.0](https://github.com/linnoff88-dev/arckhe-eventos-shorts/releases/tag/v1.0.0) (`<area>.mp4`); o repo só tem a página.
